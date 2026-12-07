@@ -1,0 +1,33 @@
+#include <stdio.h>
+
+void circle() {
+    float r, area;
+    printf("Enter radius: ");
+    scanf("%f", &r);
+    area = 3.14 * r * r;
+    printf("Area of circle = %.2f\n", area);
+}
+
+void rectangle() {
+    int l, b;
+    float area;
+    printf("Enter length and breadth: ");
+    scanf("%d %d", &l, &b);
+    area = l * b;
+    printf("Area of rectangle = %.2f\n", area);
+}
+
+void triangle() {
+    float base, height, area;
+    printf("Enter base and height of triangle: ");
+    scanf("%f %f", &base, &height);
+    area = 0.5 * base * height;
+    printf("Area of triangle = %.2f\n", area);
+}
+
+int main() {
+    circle();
+    rectangle();
+    triangle();
+    return 0;
+}
